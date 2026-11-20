@@ -87,7 +87,6 @@
     renderExperience();
     renderPublications();
     renderNotes();
-    renderFooter();
 
     // 通用：data-ui / data-field 自动填充
     Array.prototype.forEach.call(document.querySelectorAll("[data-ui]"), function (n) {
@@ -428,11 +427,6 @@
     });
   }
 
-
-  function renderFooter() {
-    $("#copyright").textContent = "© " + new Date().getFullYear() + " " + t(SITE.footer.owner);
-    $(".footer-note").textContent = t(SITE.footer.note);
-  }
 
   // 隐藏空栏目，并按「实际可见的栏目」重新编号，
   // 否则删掉中间某一栏后序号会跳号（01 02 03 04 07）。

@@ -180,16 +180,7 @@ const SITE = {
 
   /* ---------------- 八、随笔 / 博客 ---------------- */
   // 尚未提供可公开访问的文章链接，栏目自动隐藏。
-  notes: [],
-
-
-  footer: {
-    owner: { zh: "于浩洋", en: "Haoyang Yu" },
-    note: {
-      zh: "使用 HTML、CSS 与 JavaScript 构建",
-      en: "Built with HTML, CSS & JavaScript"
-    }
-  }
+  notes: []
 };
 
 

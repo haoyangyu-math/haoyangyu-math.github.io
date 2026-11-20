@@ -330,13 +330,6 @@ a.proj-mentor-name:hover { color: var(--accent); border-bottom-color: var(--acce
 .note-arrow { color: var(--rule); transition: color .2s; }
 .note:hover .note-arrow { color: var(--accent); }
 
-/* ---------- 页脚 ---------- */
-.footer { border-top: 1px solid var(--rule); padding: 26px 0 34px; }
-.footer-inner {
-  display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between;
-  font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint);
-}
-
 /* ---------- 进场动画（克制一点）---------- */
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
 .reveal.in { opacity: 1; transform: none; }
