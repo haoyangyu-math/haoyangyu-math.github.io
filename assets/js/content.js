@@ -19,12 +19,8 @@ const SITE = {
     brand: '<span class="bb">Y</span>u',
     name: { zh: "于<b>浩洋</b>", en: "Haoyang <b>Yu</b>" },
     role: {
-      zh: "数学与应用数学专业本科生 · 2027 年毕业",
-      en: "Undergraduate in Mathematics and Applied Mathematics · Class of 2027"
-    },
-    affiliation: {
-      zh: "北京大学 数学科学学院",
-      en: "School of Mathematical Sciences, Peking University"
+      zh: "北京大学数学专业本科生 · 2027 年毕业",
+      en: "Mathematics undergraduate at Peking University · Class of 2027"
     },
     // 首屏一句话简介；具体方向写在「研究兴趣」栏目里，这里不再展开。
     tagline: {
@@ -219,7 +215,6 @@ const UI = {
   secPublications: { zh: "论文与预印本", en: "Publications" },
   secNotes:        { zh: "随笔",         en: "Notes" },
 
-  viewResearch:    { zh: "查看研究兴趣", en: "Explore my interests" },
   cv:              { zh: "简历 CV",      en: "Curriculum Vitae" },
   fullList:        { zh: "完整列表 →",   en: "Full list →" },
 

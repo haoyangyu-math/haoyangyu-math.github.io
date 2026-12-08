@@ -136,8 +136,7 @@ figure { margin: 0; }
   margin-bottom: 18px;
 }
 .hero-name .accent { color: var(--accent); }
-.hero-role { font-size: 1.05rem; font-weight: 400; margin-bottom: 2px; }
-.hero-affil { color: var(--ink-dim); font-size: .96rem; margin-bottom: 26px; }
+.hero-role { font-size: 1.05rem; font-weight: 400; margin-bottom: 26px; }
 .hero-bio { max-width: 46ch; color: var(--ink-dim); margin-bottom: 30px; }
 
 /* 文字型链接，取代填色按钮 */
