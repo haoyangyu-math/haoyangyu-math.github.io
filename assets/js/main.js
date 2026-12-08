@@ -276,9 +276,13 @@
       })
     );
     var labels = { all: "filterAll", journal: "filterJournal", conference: "filterConference", preprint: "filterPreprint" };
+    // 只有一种类型时筛选按钮没有意义；没有 Scholar 链接时整行都不显示
+    var showFilters = types.length > 2;
+    $(".pub-tools").style.display = showFilters || SITE.profile.scholar ? "" : "none";
 
     var fb = $("#pubFilters");
     fb.innerHTML = "";
+    fb.style.display = showFilters ? "" : "none";
     types.forEach(function (ty) {
       var b = el("button", "filter" + (ty === pubFilter ? " on" : ""), t(UI[labels[ty]]));
       b.type = "button";

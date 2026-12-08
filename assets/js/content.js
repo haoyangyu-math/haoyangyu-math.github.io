@@ -124,7 +124,22 @@ const SITE = {
 
   /* ---------------- 六、论文与预印本 ---------------- */
   // 还没有论文时显示 publicationsEmpty 这句话；填了论文就自动换成列表。
-  publications: [],
+  publications: [
+    {
+      year: 2026,
+      type: "preprint",
+      title: {
+        zh: "Correction terms of Torelli surgeries in genus two",
+        en: "Correction terms of Torelli surgeries in genus two"
+      },
+      authors: "Haoyang Yu",
+      venue: { zh: "arXiv:2612.08111 [math.GT]", en: "arXiv:2612.08111 [math.GT]" },
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2612.08111" },
+        { label: "PDF", url: "https://arxiv.org/pdf/2612.08111" }
+      ]
+    }
+  ],
   publicationsEmpty: { zh: "会有的会有的🥲", en: "It'll come, it'll come 🥲" },
 
   /* ---------------- 七、荣誉与奖项 ---------------- */
