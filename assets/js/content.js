@@ -132,7 +132,8 @@ const SITE = {
       venue: { zh: "arXiv:2612.08111 [math.GT]", en: "arXiv:2612.08111 [math.GT]" },
       links: [
         { label: "arXiv", url: "https://arxiv.org/abs/2612.08111" },
-        { label: "PDF", url: "https://arxiv.org/pdf/2612.08111" }
+        { label: "PDF", url: "https://arxiv.org/pdf/2612.08111" },
+        { label: "Slides", url: "assets/files/Haoyang_Yu_2026-12-10.pdf?v=e42621c228ed" }
       ]
     }
   ],
