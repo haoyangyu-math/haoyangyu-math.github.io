@@ -27,16 +27,18 @@
     return path.split(".").reduce(function (o, k) { return o == null ? o : o[k]; }, SITE);
   }
 
-  /* ---------- 各栏目定义（内容为空则自动隐藏）---------- */
+  /* ---------- 各栏目定义（内容为空则自动隐藏）----------
+     顺序要和 index.html 里各 <section> 的顺序一致，栏目编号按这里排。
+     nav: false 的栏目照常显示在页面上，但不进顶部导航栏。 */
   var SECTIONS = [
     { id: "about",        ui: "navAbout",        has: function () { return SITE.about.length; } },
     { id: "research",     ui: "navResearch",     has: function () { return SITE.research.length; } },
-    { id: "works",        ui: "navWorks",        has: function () { return (SITE.works || []).length; } },
-    { id: "projects",     ui: "navProjects",     has: function () { return SITE.projects.length; } },
     { id: "publications", ui: "navPublications", has: function () {
       return SITE.publications.length || t(SITE.publicationsEmpty);
     } },
+    { id: "projects",     ui: "navProjects",     has: function () { return SITE.projects.length; } },
     { id: "experience",   ui: "navExperience",   has: function () { return SITE.experience.length; } },
+    { id: "works",        ui: "navWorks",        nav: false, has: function () { return (SITE.works || []).length; } },
     { id: "notes",        ui: "navNotes",        has: function () { return SITE.notes.length; } }
   ];
 
@@ -110,7 +112,7 @@
     var box = $("#navLinks");
     box.innerHTML = "";
     SECTIONS.forEach(function (s) {
-      if (!s.has()) return;
+      if (!s.has() || s.nav === false) return;
       var a = el("a", null, t(UI[s.ui]));
       a.href = "#" + s.id;
       a.dataset.target = s.id;

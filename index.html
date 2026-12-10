@@ -107,15 +107,19 @@
     </div>
   </section>
 
-  <!-- 项目 -->
-  <section class="section" id="works">
+  <!-- 论文 -->
+  <section class="section" id="publications">
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-num">03</span>
-        <h2 class="sec-title" data-ui="secWorks"></h2>
+        <h2 class="sec-title" data-ui="secPublications"></h2>
       </div>
-      <p class="sec-lead reveal" data-field="worksLead"></p>
-      <div class="work-grid" id="workGrid"></div>
+      <div class="pub-tools reveal">
+        <div class="filters" id="pubFilters"></div>
+        <a class="pub-scholar" id="scholarLink" href="#" target="_blank" rel="noopener" data-ui="fullList"></a>
+      </div>
+      <ol class="pub-list" id="pubList"></ol>
+      <p class="pub-empty reveal" id="pubEmpty"></p>
     </div>
   </section>
 
@@ -131,22 +135,7 @@
   </section>
 
   <!-- 荣誉与奖项 -->
-  <section class="section" id="publications">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">06</span>
-        <h2 class="sec-title" data-ui="secPublications"></h2>
-      </div>
-      <div class="pub-tools reveal">
-        <div class="filters" id="pubFilters"></div>
-        <a class="pub-scholar" id="scholarLink" href="#" target="_blank" rel="noopener" data-ui="fullList"></a>
-      </div>
-      <ol class="pub-list" id="pubList"></ol>
-      <p class="pub-empty reveal" id="pubEmpty"></p>
-    </div>
-  </section>
-
-  <section class="section alt" id="experience">
+  <section class="section" id="experience">
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-num">05</span>
@@ -156,7 +145,17 @@
     </div>
   </section>
 
-  <!-- 论文 -->
+  <!-- 项目：放在最后，不进顶部导航 -->
+  <section class="section alt" id="works">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">06</span>
+        <h2 class="sec-title" data-ui="secWorks"></h2>
+      </div>
+      <p class="sec-lead reveal" data-field="worksLead"></p>
+      <div class="work-grid" id="workGrid"></div>
+    </div>
+  </section>
 
   <!-- 随笔 -->
   <section class="section alt" id="notes">
@@ -173,7 +172,7 @@
 
 </main>
 
-<script src="assets/js/content.js?v=c28408ef716f"></script>
-<script src="assets/js/main.js?v=a0f444b99624"></script>
+<script src="assets/js/content.js?v=fb5c27af7c9b"></script>
+<script src="assets/js/main.js?v=dad4c19f05f1"></script>
 </body>
 </html>
